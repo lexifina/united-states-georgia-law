@@ -1,0 +1,14 @@
+# Sec. 30-1492. Duties of flea market promoter, operator, or owner.
+
+(a) Every flea market promoter, operator, or owner authorized to operate a flea market under this article shall, on a regular basis, inspect or cause to be inspected the merchandise sold or offered for sale by flea market vendors who are operating on the premises of the flea market promoter, operator, or owner. Such inspections shall also verify that each vendor’s vending permit photo identification card, and that of any assistant vendors, are displayed as required by section 30-1481(d). Such inspections shall be carried out on at least a monthly basis during the time the flea market is in operation; provided that the inspection of merchandise maintained by flea market vendors selling recordings shall be inspected on a weekly basis. In connection with such regular inspections, flea market promoters, operators, or owners shall be authorized to inspect the records maintained by flea market vendors pursuant to section 30-1463. Should the flea market vendor fail or refuse to provide such merchandise for inspection, or should the inspection of such merchandise or any records kept regarding such merchandise indicate to the flea market promoter, operator, or owner, or their designee, that illicit recordings are being sold or offered for sale by the flea market vendor, the flea market promoter, operator, or owner, or their designee shall within 24 hours provide such information, together with information identifying
+$\S 30-1492$
+
+ATLANTA CODE
+
+the flea market vendor, to law enforcement officials, and take all such other actions as may be reasonable under the circumstances to stop such illegal activities, including the filing of a written complaint as provided in section 30-1489(e).
+
+(b) Failure by a flea market promoter, operator, or owner or their designee to carry out the inspections required by this section; to report the failure or refusal of flea market vendors to make merchandise or any associated records available for inspection by the flea market promoter, operator, or owner or their designee; or to report the sale or offering for sale of illicit recordings to law enforcement officials within 24 hours shall be grounds for the suspension or revocation of the flea market promoter’s, operator’s, or owner’s flea market vending permit, as provided in section 30-1489.
+
+(c) Each flea market promoter, operator, or owner shall, as a condition of receiving a flea market vending permit for the operation of any flea market, certify that he or she is aware of the duties imposed on flea market promoters, operators, and owners to take all actions as required by this section to prevent the sale of illicit recordings by flea market vendors who are operating on the premises of the flea market promoter, operator, or owner.
+
+(Ord. No. 2004-59, § 13, 9-28-04)
