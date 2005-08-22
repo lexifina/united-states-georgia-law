@@ -1,0 +1,7 @@
+# Sec. 16-18U.004. Application procedures.
+
+A special administrative permit shall be required for development in this district as set forth in this section. A special administrative permit (SAP) application and seven copies each of a site plan, landscape plan and elevation drawings of each exterior façade shall be submitted and approved by the director of the bureau of planning prior to the applicant filing for a building permit. All new construction, including additions to existing buildings, expansions of existing outdoor dining, outdoor dining within required sidewalk areas, or any construction which results in increased lot coverage or a modification of the building footprint within this district, shall be subject to said site plan review and approval. Before making application for a special administrative permit, a pre-application conference between the applicant and the director of the bureau of planning or the director’s designee is required to discuss the application and relevant requirements of these regulations. Said pre-
+
+application conference shall be held within 14 days of the date of the request by the applicant, unless a longer period is mutually agreed upon. All applications for a special administrative permit shall be processed in accordance with the standards and procedures applicable to said SAP applications contained in Chapter 25 of Part 16 except as otherwise modified by this Chapter 18U.
+
+(Ord. No. 2005-51, § 1(Att. A), 8-22-05)
