@@ -1,0 +1,5 @@
+# Sec. 142-5. Responsible city department.
+
+The SEM shall be responsible for overseeing the issuance of all outdoor event permits. For a park facility reservation permit (section 142-102) or a large gathering that occurs in a park (section 142-104(b)), an applicant shall provide all information and items necessary to receive an outdoor event permit to either the SEM or the department of park, recreation, and cultural affairs. For all other outdoor events, the applicant shall provide all information and items necessary to receive an outdoor event permit to the SEM, with the exception of information required to obtain an alcohol license, as set forth in section 142-32(c) below. The specific types of outdoor events, and the information required for the permitting of each, is set forth in the remaining articles of this chapter. The SEM shall also be responsible for carrying out the other functions of this chapter, including but not limited to processing the application and maintaining any records or forms needed for such processing.
+
+(Ord. No. 2006-66, § 15, 9-26-06)
