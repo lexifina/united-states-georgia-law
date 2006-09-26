@@ -1,0 +1,14 @@
+# Sec. 142-4. Purpose and intent.
+
+The City of Atlanta finds that an ever-increasing number of demands are being made upon city resources and infrastructure by applications to hold outdoor festivals and other outdoor events in the city streets, sidewalks, and parks. In addition, large outdoor gatherings on private property require the deployment of city resources. In order to conserve and allocate the city’s resources, both in terms of personnel and of the natural areas and infrastructure, and to adequately protect public safety and the safety, health and welfare of outdoor event participants, neighboring property owners, residents and businesses, the city finds that it is necessary to regulate the use of the city’s parks and streets by those desiring to hold outdoor events on public property, and to regulate large outdoor events on private property.
+
+The intent of the city in adopting this outdoor events chapter is to insure that the city will have adequate advance notice of outdoor events. The city also wishes to work cooperatively with the applicant in order to properly plan for and allocate the city services that will be needed, such as security, solid waste and traffic control. The intent is also to insure that the city’s parks are protected from extreme wear and tear, by limiting the number and type of events held in parks. To this end the city has authorized the creation of festival
+districts, so that the burden of providing a venue for outdoor festivals does not fall disproportionately upon certain districts to their detriment.
+
+It is also the intent of the city, and the purpose of this chapter, that, insofar as is possible, the costs to the city in providing services to outdoor festivals are recouped, although it is not the intention that the cost of outdoor festival permit fees be used for revenue production. The city desires to promote and encourage events for the greater good and cultural diversity of the city, and to abate the cost thereof, where the amount of the abatement shall be determined regardless of content, message or host, in accordance with the terms of this chapter. The costs to be recouped for outdoor festivals include, but are not limited to: personnel, equipment and supplies, wastewater, utilities, park and public right-or-way mainte-
+
+nance (including long-term degradation), and park monitoring. The city also intends to recoup a small percentage of the city's administrative costs for other outdoor events.
+
+Lastly, the intent of this chapter is to simplify the process that the public uses to obtain outdoor event permits. The outdoor events chapter requires all applicants to provide all application information to the SEM only, regardless of the type of outdoor event being held. If approval is required from other city departments prior to granting the permit, it shall be the responsibility of the SEM to obtain that approval or disapproval.
+
+(Ord. No. 2006-66, § 15, 9-26-06)
