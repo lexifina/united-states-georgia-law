@@ -1,0 +1,18 @@
+# Sec. 110-76. Prohibited conduct in parks during outdoor events, assemblies.
+
+(a) It shall be unlawful for any person using a park during an outdoor festival or assembly, as defined in Chapter 142 of this Code of Ordinances, to do, or permit a minor child in his/ her custody to do, any of the following acts:
+
+(1) Ride, drive or operate bicycles, motorcycles, mopeds or any other motor
+vehicles, or ride skateboards or skates onto or in the festival production area, as defined in Chapter 142 of this Code of Ordinances, or onto or in prohibited areas in the park. The prohibited areas, some of which may be inside of the festival production area, include the children’s area, vending locations, craft demonstration area, performing arts venues, health and fitness expos, hot air balloon staging areas, roads, walks, courts, pools, and athletic fields. These items may be carried into or through the festival production area and prohibited areas if they are not ridden. This provision shall not apply to emergency medical personnel, nor to officials or employees of the City of Atlanta acting in their official capacity, nor to vendors restocking their merchandise, nor to vendors providing sanitation services for the outdoor festival. In addition, this provision shall not apply to any person working at the direction of the outdoor festival host, or her/his designee. Nothing in this provision shall waive the prohibitions set forth in section 110-87 of this chapter, though the Commissioner of the department of parks, recreation, and cultural affairs shall have the sole discretion to allow the outdoor festival host to install temporary roadways in the park to be utilized for outdoor festival set-up and take-down only, provided that the Commissioner’s permission is in writing and states the exact location where the temporary roadway may be created.
+
+(2) Bring in, carry, or in any way possess, play or operate any radio, musical instrument or similar device which is producing or reproducing sound in the park in such a manner as to be plainly audible to other persons in the park, other than the operator of the device. This subsection shall not apply to persons performing in the outdoor festival or assembly. All radios and musical devices with earphones are permitted.
+
+(3) Bring, carry or in any way possess charcoal-fired portable grills. This provision shall not prohibit the use of charcoal in city grills placed in the park for public use.
+
+(4) Engage in outdoor cooking except in a city grill, or in an area designated in writing and defined by on-site signage by the Commissioner of the department of parks, recreation, and cultural affairs or her/his designee. This provision shall not apply to authorized outdoor festival vendors.
+
+(5) Alcohol consumption in a park is prohibited except during permitted outdoor festivals. Alcohol consumption is allowed in a park during a permitted outdoor festival, except that an outdoor festival host shall have the right to prohibit alcohol consumption at the outdoor festival. An outdoor festival host shall also have the right to require that alcohol consumed at the outdoor festival be purchased or obtained from an official outdoor festival vendor. Such limitations shall be noted on the outdoor festival permit application.
+
+(b) City rules regarding whether pets shall be allowed in a park during an outdoor festival, as defined in Chapter 142 of this Code of Ordinances, are set forth in Code section 110-70(d) and (e). (Code 1977, § 10-2030; Ord. No. 2003-112, § 9, 12-9-03; Ord. No. 2006-66, § 6, 9-26-06)
+
+Editor’s note—Ord. No. 2006-66, § 14, provided for an effective date of Jan. 1, 2007.
