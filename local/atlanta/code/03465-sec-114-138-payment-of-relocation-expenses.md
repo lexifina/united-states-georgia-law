@@ -1,0 +1,3 @@
+# Sec. 114-138. Payment of relocation expenses.
+
+A department head may request authorization to pay a newly hired executive or managerial employee’s relocation expenses associated with a move from another state, in an amount not to exceed ten percent of the maximum salary authorized for the position. The chief operation officer, the chief financial officer and the commissioner of human resources must approve such relocation expense reimbursement. Relocation expenses as provided herein shall only be paid to newly hired persons who establish domicile within the corporate boundaries of the city. (Ord. No. 2007-22(06-O-2700), § 1, 3-27-07)
