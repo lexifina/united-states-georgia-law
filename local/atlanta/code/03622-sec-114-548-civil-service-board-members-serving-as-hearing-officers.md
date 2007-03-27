@@ -1,0 +1,5 @@
+# Sec. 114-548. Civil service board members serving as hearing officers.
+
+(a) *Authorized.* For the purposes of holding hearings of appeals as provided in article IV of this chapter and otherwise assisting in the resolution of appeals under this article, the civil service board shall serve as individual hearing officers. In a dismissal, a panel of three board members shall be convened for the purpose of hearing the dismissal. Notwithstanding any other authority and duties given to the civil service board members, as individual hearing officers they shall compile evidence, prepare findings of fact, issue initial decisions and the basis therefor, certify records and make investigations of matters under the jurisdiction of this article where a review is appropriate.
+
+(b) *Assignment of hearing officers to appeals.* Upon appointment to the civil service board, the appointee’s name shall be placed in the alphabetical listing of civil service board members for the purpose of being assigned appeals as scheduled by the commissioner of human resources. Appeals will be assigned according to alphabetical rotation of names. (Ord. No. 2007-22(06-O-2700), § 1, 3-27-07)
