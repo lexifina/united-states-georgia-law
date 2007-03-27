@@ -1,0 +1,7 @@
+# Sec. 114-328. Promotional appointments.
+
+(a) If an employee is removed during the probationary period following a promotion, for failure to perform satisfactorily the duties of the higher position, such employee may be returned to the position held prior to the promotion or to a similar position. Should an appropriate vacancy not exist, the employee may be allowed to remain in the position out of class until there is a vacancy in an existing position in the lower class. A probationary promotional appointment shall not affect an employee’s earned regular status and rights in the classified service which have been acquired in another position.
+
+(b) Promotions of employees covered by this division shall be made only according to merit and fitness and must be attained by competitive examinations, regardless of the number of applicants seeking promotion. Such examinations shall be administered by the department of human resources. All promotions in the classified service, except those under section 114-251, shall be for a probationary period of six months. During the probationary period, the person so promoted may be demoted by the appointing authority to the position the person formerly held, without a hearing. Any person so demoted shall be credited with any pay adjustments that the person would have earned in the position formerly held by such person had such person not been promoted.
+
+(Ord. No. 2007-22(06-O-2700), § 1, 3-27-07)
