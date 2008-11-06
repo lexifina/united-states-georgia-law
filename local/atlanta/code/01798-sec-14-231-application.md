@@ -1,0 +1,7 @@
+# Sec. 14-231. Application.
+
+(a) Every person desiring to obtain a license to operate a burlesque theater shall make written application to the license review board upon forms to be prepared by the mayor. Among other provisions in the form, it shall state the name and address of the applicant, the place where the proposed burlesque theater is to be located, if a partnership, the names of the partnership, the names of the partners, if a corporation, the names of the officers and other information as may be required by the license review board.
+
+(b) Upon receipt of a completed application, the license review board shall hold a public hearing on the application at a regularly scheduled license review board meeting and shall recommend to the mayor that the application for a license be granted or denied. The mayor, upon receiving the recommendation of the license review board, may, within 60 calendar days of receipt of said recommendation, deny or grant an application for a new license. In addition, within said 60-day period, if the mayor determines there is a need to correct a clear error or prevent a manifest injustice, the mayor may remand the application or matter back to the license review board for further hearing. If the mayor fails to take action within the 60-day period, the recommendation of the license review board shall become the final decision of the mayor.
+
+(Code 1977, § 14-6073; Ord. No. 2008-79(08-0-1677), § 5, 11-6-08)
