@@ -1,0 +1,5 @@
+# Sec. 2-1267. Responsibility for selection of methods of construction-related services.
+
+Under this article, the using agency, at the time the construction project is being developed, shall provide the chief procurement officer and the office charged with monitoring capital projects with information for the scheduling of the project and, if necessary, for the method of selection of architect-engineer and land surveying services, construction services and construction management of the project. In determining which method to use for the selection of architect-engineering and land surveying services, construction services and construction management, the chief procurement officer shall consider the city’s requirements, its resources and the potential contractor’s capabilities. The methods chosen shall be those which are most advantageous to the city and which will result in the most timely, economical and successful completion of the construction project.
+
+(Ord. No. 2009-78(09-0-1876), § 6, 12-15-09)
