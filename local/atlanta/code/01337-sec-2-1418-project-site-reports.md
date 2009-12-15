@@ -1,0 +1,5 @@
+# Sec. 2-1418. Project site reports.
+
+Under this article, when a construction contract exceeds $10,000.00, a project site report, on forms provided by the contract compliance officer, shall be completed and submitted by the contractor and subcontractor not more than 45 days from the beginning of the work on the site. Such project site reports shall include such information as to employment practices and statistics of the contractor and subcontractor and shall be in such form as the contract compliance officer may prescribe. If the term of the contract exceeds 90 days, such project site report shall be submitted once each 45 days or more frequently if the contract compliance officer determines that such a submittal is necessary for a continuing evaluation of the work force composition. Subcontractors shall complete and submit such project site reports to the contractor for transmittal to the city. Post-award reports shall be viewed as one means of determining contract compliance.
+
+(Ord. No. 2009-78(09-0-1876), § 11, 12-15-09)
