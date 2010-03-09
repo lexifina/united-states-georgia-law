@@ -1,0 +1,3 @@
+# Sec. 62-46. Pretrial diversion fee.
+
+In every case that a defendant is allowed to participate in any pretrial diversion program under the supervision of the solicitor of the municipal court, there shall be imposed a fee as a condition of completion of the pretrial diversion program. Such a fee shall be in an amount not to exceed $300.00. Any fee may be waived or amended upon determination as to undue hardship, inability to pay and any other extenuating factors that prohibit collection of the fee. All fees collected shall be paid into the general fund of the city and shall be applied to defray the cost of the administration of the program. (Ord. No. 2002-24, § 1, 4-5-02; Ord. No. 2010-06(10-0-0307), § 1, 3-9-10)
