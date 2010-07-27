@@ -1,0 +1,13 @@
+# Sec. 74-44. Validity and liability.
+
+(a) Validity. If any section, paragraph, clause, phrase, or provision of this article shall be adjudged invalid or held unconstitutional, such decisions shall not affect the remaining portions of this article.
+
+(b) Liability.
+
+(1) Neither the approval of a plan under the provisions of this article, nor the compliance with provisions of this article shall relieve any person from the responsibility for damage to any person or property otherwise imposed by law nor impose any liability upon the city or district for damage to any person or property.
+
+(2) The fact that a land-disturbing activity for which an LDA permit has been issued results in injury to the property of another shall neither constitute proof of nor create a presumption of a violation of the standards provided for in this article or the terms of the LDA permit.
+
+(3) No provision of this article shall permit any persons to violate the Georgia Erosion and Sedimentation Act of 1975, the Georgia Water Quality Control Act or the rules and regulations promulgated and approved there under or pollute any waters of the state as defined thereby.
+
+(Ord. No. 2004-48, § 3, 8-20-04; Ord. No. 2010-43(10-O-0808), § 10, 7-27-10)
