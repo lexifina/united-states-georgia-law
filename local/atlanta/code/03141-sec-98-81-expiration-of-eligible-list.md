@@ -1,0 +1,5 @@
+# Sec. 98-81. Expiration of eligible list.
+
+Eligible lists under this division, unless earlier exhausted, shall be in effect for 24 months from the date the list was approved by the police chief in accordance with section 98-79. Eligible lists shall not be extended beyond their expiration date, and all vacancies existing on the expiration date shall be filled from the eligible list; however, section 98-83(b) shall still apply. A new examination announcement, as provided for in section 98-67, will be published within a reasonable time after a list is exhausted as determined by the commissioner of human resources 180 days before the expiration of a list or after a list is exhausted, which ever shall be earlier. When a new examination announcement has not been published following the expiration of a list, a written notice explaining the reasons for such failure to publish a new announcement shall be given to all members of the department of police, the mayor and the appropriate legislative oversight committee within 30 days after a list has expired.
+
+(Ord. No. 2011-36(11-O-1141), § 4, 8-24-11)
