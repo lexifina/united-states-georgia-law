@@ -1,0 +1,3 @@
+# Sec. 18-151. Rabies cases to be reported.
+
+It shall be the duty of any person knowing of a rabid animal, or of any animal showing symptoms of rabies, to immediately report such animal to the health department or its designee and give as much pertinent information as possible. Any bite by an animal shall be reported to the health department or its designee. The animal control office, in order to maintain an effective epidemiological surveillance and control program, shall maintain a record of its rabies related activities, including investigation and confirmation of rabies in animals in the manner and frequency stipulated by the health department. (Ord. No. 2012-30(12-0-0784), § 2, 6-27-12)
