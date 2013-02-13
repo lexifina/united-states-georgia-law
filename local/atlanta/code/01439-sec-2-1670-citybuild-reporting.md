@@ -1,0 +1,5 @@
+# Sec. 2-1670. CityBuild reporting.
+
+The CityBuild Director working in conjunction with the chief procurement officer shall establish reporting procedures for construction contractors and subcontractors to submit to AWDA and the department of procurement. Such reports shall be for the purposes of allowing the city to monitor compliance with and effectiveness of this policy. All reports submitted by construction contractors and subcontractors shall be accompanied by a statement of compliance indicating that such reports are accurate and complete. Based upon the reports received from construction contractors, subcontractors and other sources of information, the CityBuild Director shall issue on or before March 1st of each calendar year an annual report setting forth pertinent details regarding the city’s progress under this article, statistics showing the utilization of apprentices and skilled construction workers under construction contracts. The CityBuild Director shall issue this annual report to the committee, to all members of the Atlanta City Council and the Mayor.
+
+(Ord. No. 2013-06(10-0-0928), § 2, 2-13-13)
