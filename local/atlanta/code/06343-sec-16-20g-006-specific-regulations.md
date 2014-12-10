@@ -1,0 +1,175 @@
+# Sec. 16-20G.006. Specific regulations.
+
+In addition to the general regulations set forth in section 16-20G.005, and any other applicable
+
+regulations, the following regulations shall apply to all rehabilitations, new construction, alterations, and other changes:
+
+(1) Generally: The following building elements and architectural features shall be considered when applying section 16-20.009 of this chapter to the West End Historic District: doors, windows, foundations, finished floor elevations, roofs, roof features, gutters, downspouts, cornices, siding, porches, steps, terraces, dormers, shutters, awnings, gateways, archways, louvres, walls, fences, and gates.
+
+(2) Building Façades:
+
+(a) All new construction shall conform to the existing building orientation by having sidewalks, front yards, porches and front doors facing and parallel to the street, and if located on a corner, the main façade shall face the principal street whenever possible.
+
+(b) At a minimum, the front of all new construction, including any portion thereof, shall be placed at the distance from the street determined by the compatibility rule. This requirement shall also apply to those sides of corner lots which also face a street.
+
+(c) All building materials, which upon completion are visible from the public right-of-way, are subject to the compatibility rule.
+
+(d) Siding repair or replacement shall match the original in material, scale and direction. For new construction and additions, brick, wood or horizontal smooth cementitious siding is permitted.
+
+(e) Contemporary design of new construction, compatible with adjacent and surrounding structures, is permitted.
+
+(f) Height of the first floor of the front façade above grade shall be subject to the compatibility rule. Notwithstanding the compatibility rule, the first floor of the principal structure shall be on foundations and shall be elevated above grade at the front façade a minimum of two entrance risers each of which shall be not less than seven inches in height. Slab-on-grade construction is not permitted.
+
+(g) No structure shall exceed that height established by the compatibility rule.
+
+(3) Windows and Doors:
+
+(a) Architecturally significant windows and doors, including details, trimwork, and framing, shall be retained.
+
+(b) Original window and door openings shall not be blocked or enclosed, in whole or in part.
+
+(c) Replacement windows and doors shall be permitted only when originals cannot be rehabilitated. Replacement windows and doors shall match the original in style, materials, shape and size, with no more than a one-inch width or height difference from the original size. The use of simulated divided lite windows is permitted.
+
+(d) If muntins and/or mullions are used, such muntins and/or mullions shall be either true divided lights or simulated divided lights with muntins integral to the sash and permanently affixed to the exterior face of glass.
+
+(e) The replacement and reconfiguration of windows on the side elevations to accommodate kitchens and bathrooms is permitted.
+
+(f) Dropped ceilings, when located below the head of a window, shall be sufficiently recessed from the window opening to maintain the original exterior appearance.
+
+(g) New doors and windows, when permitted, shall be compatible in scale, size, proportion, placement, and style to existing windows and doors.
+
+ZONING
+
+(h) The ratio of openings to solid for all new construction (for example, windows to wall) shall be established by the compatibility rule.
+
+(i) The scale, size, proportion, and location of all openings in new construction shall be established by the compatibility rule.
+
+(j) New windows or doors added to existing structures shall be located façades that don't face a public street.
+
+(k) New or replacement doors shall be made of wood and shall contain a rectangular light opening subject to the compatibility rule as to its scale, size, proportion placement, and style to original doors within that block face.
+
+(4) Storm Doors, Storm Windows, Shutters and Awnings:
+
+(a) Shutters shall not be added to the building if they were not a part of the original building.
+
+(b) Shutters shall be operable or appear operable, and shall fit the size of the window.
+
+(c) Replacement shutters shall match the original shutters in design, materials and configuration.
+
+(d) Storm doors, screen doors or storm windows shall be of compatible design and shall not cover, obscure or dominate significant architectural details.
+
+(e) Fabric and metal awnings are permitted. All other types of canopies and awnings are prohibited.
+
+(5) Foundations:
+
+(a) Foundation materials, including infill materials, shall replicate the original materials in. size, shape, color, texture and mortar, and shall be installed using construction techniques similar to the original.
+
+(b) New foundations shall be of masonry or concrete construction. Other foundation materials are permitted provided they are appropriate to the building on which they are located and in scale, materials and style with adjacent and surrounding buildings.
+
+(c) Slab on grade is not permitted.
+
+(d) Lattice, painted concrete block, brick or stucco shall be used as infill between foundation masonry piers when infill is otherwise required.
+
+(6) Chimneys:
+
+(a) Chimneys shall match original materials, mortar, color and pattern whenever possible.
+
+(b) New chimneys shall be faced with brick or stucco.
+
+(c) Siding on chimneys is prohibited.
+
+(d) When any portion of a chimney is visible from a public street as a façade element, the chimney shall originate at grade.
+
+(7) Roofs:
+
+(a) Replacement roofing materials shall be of the same size, texture and material as existing, exposed roofing materials when the existing, exposed roofing materials constitute a significant architectural feature of the structure.
+
+(b) Cold-rolled roofing is permitted only on flat roofs. Corrugated metal and corrugated fiberglass roofs are not permitted.
+
+(c) The use of synthetic roofing materials is permitted if not visibly distinguishable from the original as viewed from the public street.
+
+(d) The shape and pitch of roofs for new construction shall be subject to the compatibility rule.
+
+(e) Skylights, solar panels and communication equipment, when otherwise allowed by these or other regula-
+
+$\S$ 16-20G.006
+
+tions, are permitted on roofs of buildings provided they are not visible from any public right-of-way.
+
+(8) Decks: Decks shall be constructed to the rear of the structure and shall not extend beyond the sides of the structure. Decks on the corner lots shall be screened with fencing or vegetation to reduce visibility from the public street.
+
+(9) Porches:
+
+(a) Architecturally significant porches, including their component features, steps and stoops shall be retained.
+
+(b) Replacement porches, steps and stoops shall match the original in size, style and materials. All front porch steps shall have closed risers and ends.
+
+(c) Porches may be enclosed with screen wire or glass provided that the main characteristics of a front porch are maintained.
+
+(d) New or replacement porches shall contain balustrades, columns and other features consistent with the architectural style of the house or other original porches in that block. The height of the top rail shall be no more than 33 inches above the finish porch floor, except as required by the City’s building code.
+
+(10) Accessory Structures: Accessory structures, such as carriage houses, smoke houses, greenhouses, tenant and alley houses, private garages, carports, electric vehicle charging stations equipped with Level 1 and/or Level 2 EVSE, air conditioners and heating units, shall be located to the side or rear of the main structure within the buildable area of the lot and shall not project beyond the front of the main structures. In addition, said structures shall be located in the least visible location within permissible areas. Screening with appropriate plant or fence materials is required if said structure is visible from the public right-of-way.
+
+(11) Landscaping: The Tree Ordinance of the City of Atlanta shall apply to the West End Historic District.
+
+(12) Paved Surfaces:
+
+(a) The original layout, patterns and paving materials of sidewalks, driveways, alleyways, curbs and streets shall be retained. The design and material of new replacement paving materials shall be subject to the compatibility rule.
+
+(b) The design and material of new paved surfaces areas, other than those specified in subsection (a) above, including driveways, walkways, and patios, or portions thereof, shall be subject to the compatibility rule.
+
+(c) New driveways shall not exceed a width of ten feet not including the flare at the street.
+
+(13) Off-Street Parking Requirements:
+
+(a) Off-street parking shall not be permitted in the front yard or half-depth front yard.
+
+(b) Carports and garages shall be behind the rear of the main structure. If the main structure is located on a corner lot, the front yard setback for that side street shall apply to the construction of a carport or garage.
+
+(c) The use of alleys for access to such parking is permitted. No variance is required for driveways accessed from an alley.
+
+(14) Fences:
+
+(a) Fences shall be fabricated of brick, iron, wood or metal pickets. Fence lines shall follow or run parallel to a property line in the front and half-depth front yards. Fences shall not obscure the front façade of the building.
+
+(b) Fences located in the front or half-depth front yard shall not exceed four feet in height. Front yard fences may exceed four feet in height pro-
+
+ZONING
+
+vided the height is no more than the height of the adjacent, contiguous fencing on immediately adjacent properties.
+
+(c) Fences shall not exceed six feet in height when located in the side or rear yards.
+
+(d) Chain link fabric is not permitted in a front yard or half depth front yard.
+
+(e) Fences may be constructed on top of a retaining wall. The combined height of the retaining wall and fence shall not exceed six feet when located in a front or half-depth front yard.
+
+(f) Walls are only permitted in the rear and side yards only when such yards are not adjacent to a public street and when such walls are located behind the rear façade of the principal structure. When such walls are permitted, they shall be six feet or less in height.
+
+(15) Retaining Walls:
+
+(a) The height of existing retaining walls located adjacent to a public right-of-way shall be maintained. New or replacement retaining walls shall be constructed of or faced with concrete stucco, natural stone or brick.
+
+(b) The height and materials of retaining walls located in the side or rear yards shall not be restricted. Concrete block may be used, provided a veneer of stone, brick, or concrete stucco is applied.
+
+(16) Ornaments:
+
+(a) Architecturally significant ornaments, such as corner boards, cornices, brackets, downspouts, railings, columns, steps, doors and window moldings, shall be retained.
+
+(b) Replacement ornaments shall be permitted only when originals cannot be rehabilitated.
+
+(c) Installation of new ornaments, where none previously existed, shall be per-
+
+mitted only when it is in accordance with the architectural style of the original structure.
+
+(17) Public Sidewalks and Planting Strips:
+
+(a) Existing public sidewalks, planting strips, and associated topography shall be retained.
+
+(b) The public sidewalk shall be the same width as the sidewalk on abutting properties.
+
+(c) The compatibility rule shall apply to public sidewalk paving materials.
+
+(d) Where a public sidewalk to be replaced is adjacent to poured concrete, original concrete hexagonal pavers or poured concrete with stamped hexagonal motif, the new sidewalk shall be poured concrete bordered with brick laid flat.
+
+(Code 1977, § 16-20G.006; Ord. No. 2011-45(11-O-0778), § 1, 10-12-11; Ord. No. 2014-53(14-O-1278), § 2(Attach. B), 12-10-14)
