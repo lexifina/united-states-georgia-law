@@ -1,0 +1,3 @@
+# Sec. 8-2234. Notification by the city of auditing requirements.
+
+(a) The department shall notify the owner of the requirements of this ordinance three years prior to the calendar year in which the covered property’s summary audit report is due and in the calendar year prior to the calendar year in which such report is due for reports due in 2019 and beyond. Such notification may occur electronically via a posting to the department website and failure to provide such notification shall not relieve the property owner of the requirement to comply with section 8-2227. (Ord. No. 2015-16(15-O-1101), § 2, 4-21-15)
