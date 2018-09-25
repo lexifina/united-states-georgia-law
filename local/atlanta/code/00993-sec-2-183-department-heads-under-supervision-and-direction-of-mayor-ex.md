@@ -1,0 +1,5 @@
+# Sec. 2-183. Department heads under supervision and direction of mayor; exception; responsibilities.
+
+(a) The department heads of each of the departments, with the exception of the heads of the departments of finance and law, shall be under the direction and supervision of the mayor. The departments of finance and law shall be responsible jointly to the mayor and council. Each department head shall be responsible for the detailed administration and direction of the affairs and operation of the department and the bureaus and offices under his or her supervision, shall exercise both detailed and general management and control thereof, and shall direct and supervise the detailed operations of the respective bureau and office directors under their jurisdiction.
+
+(Ord. No. 2002-71, § 3, 9-16-02; Ord. No. 2007-09, § 1, 2-28-07; Ord. No. 2007-63(06-O-0787), § 1, 10-24-07; Ord. No. 2009-11 (09-O-0477), § 1, 3-25-09; Ord. No. 2012-24(12-O-0685), § 1, 5-30-12; Ord. No. 2018-41(18-O-1266), § 3, 9-25-18)
