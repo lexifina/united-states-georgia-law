@@ -1,0 +1,7 @@
+# Sec. 15-08.006. Stormwater detention areas.
+
+Where water detention facilities are required pursuant to this part, or by chapter 138 of this Code, or by any other applicable local, state or federal regulation, in the approval of any subdivision, the area or areas of any lot or lots on which that portion of the facility serving the area of the five-year storm storage elevation is located shall be increased by an amount equal to the total area of land which is required for the development of the water detention area.
+
+Open water detention structures shall not be located within any yard adjacent to a public street, provided that the commissioner of the department of transportation may approve an underground detention facility that is so located, and further provided that where an applicant proposes to construct a collective detention area that serves as an amenity area for the entire subdivision, the director, bureau of planning shall have the discretion to approve said collective detention area. In both instances, the applicant shall provide an agreement holding the City of Atlanta harmless from liability for the construction and maintenance of said water management facilities, and the subdivision plat shall contain a notation that assigns all legal responsibility to the owners for the construction and maintenance of said water management facilities.
+
+(Code 1977, § 15-08.006; Ord. No. 2013-18(13-O-0426), § 1, 5-29-13; Ord. No. 2020-33(20-O-1381), § 5, 6-23-20)
