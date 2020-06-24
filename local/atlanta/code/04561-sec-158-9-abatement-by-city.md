@@ -1,0 +1,5 @@
+# Sec. 158-9. Abatement by city.
+
+If after 20 calendar days from the date of the notice no hearing has been requested and the condition described in the notice has not been abated, the code enforcement officer or his/her designee may cause the condition to be abated by the Department of Public Works, the Atlanta Police Department, or by the procurement of private contractor services, at the expense of the property owner. Abatement of such condition shall also include the removal of any junk, trash and debris also found on the abandoned property. If the Atlanta Municipal Court finds a violation to exist, the code enforcement officer or his/her designee may cause the condition to be abated by the Department of Public Works, the Atlanta Police Department, or by the procurement of private contractor services, at the expense of the property owner after 72 hours unless the Atlanta Municipal Court directs otherwise.
+
+(Ord. No. 2011-51(11-O-0136), § 3, 11-16-11; Ord. No. 2020-36(20-O-1418), § 1, 6-24-20)
