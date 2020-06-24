@@ -1,0 +1,9 @@
+# (b) Contribution boxes.
+
+(1) On one designated Homeless Persons Memorial Day per year, contribution boxes shall be distributed to various businesses, restaurants, and retail establishments throughout the City of Atlanta at their election and shall be placed inside each establishment for the purpose of collecting donations for the poor and homeless. Signs shall be affixed to the contribution boxes explaining that 100 percent of the donations will be directed to homelessness service organizations.
+
+(2) All proceeds collected from the contribution boxes shall be distributed on an annual basis by city council. The regional commission on homelessness (hereinafter referred to as the RCH) shall be authorized to draft grant applications to be approved by the city council. Said applications must include inquiries regarding the financial status of the organization, its history of providing services to the homeless of Atlanta, and a requirement that how disbursed funds from the parking meters are applied must be reported to the RCH. Upon approval of said applications, the RCH shall be authorized to review completed applications from 501(c)(3) organizations that provide services to the homeless in the City of Atlanta. Based upon its review of the applications, the RCH shall recommend to city council how collected funds should be distributed among qualified applicants. After reviewing all recommendations, the city council shall vote and determine how funds shall be distributed among the qualified organizations. Said review process shall take place annually and selected organizations shall receive disbursements the January following the selection period.
+
+(Ord. No. 2005-91, § 1, 12-13-05; Ord. No. 2008-16(08-O-0335), § 2, 3-11-08; Ord. No. 2014-52(14-O-1552), § 1, 11-25-14; Ord. No. 2020-12(20-O-1140), § 7, 2-11-20; Ord. No. 2020-30(20-O-1377), § 17, 6-24-20)
+
+*Editor’s note—Formerly § 42-43.*
