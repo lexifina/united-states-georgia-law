@@ -1,0 +1,33 @@
+# Sec. 19-1018. Administrative appeals.
+
+(a) *Right to Appeal.* As required by O.C.G.A. § 36-71-10 the commissioner of the department of city planning, or the commissioner's designee, is appointed to hear the administrative appeal. Applicants or feepayers who have been assessed a development impact fee that is due and payable in connection with the issuance of a permit or who have received a written determination of the amount of the development impact fee, credit or refund shall be entitled to an administrative appeal to the commissioner, or the commissioner's designee, as provided in this section.
+
+(b) *Notice of Appeal.* The appellant shall file a written request with the commissioner, or the commissioner's designee, for an administrative appeal within 30 days of the date of receipt of the written determination of the amount of the development impact fee due, or the amount of a refund, credit, or reimbursement. The notice of appeal shall include a short, plain statement of the basis for the appeal and such other documents as set forth in this section. The appeal may be served on the director by certified mail or by presentation to the office of planning during such business hours when the office is open to the general public, provided however that the acceptance of the appeal after the thirty-day period has elapsed shall not constitute a waiver of the time limit for filing such appeal. The notice of appeal shall also contain the address where notices are to be sent.
+
+(c) *Right to be Heard.* The appellant shall have the right to be heard and may so request as a part of the notice of appeal within 15 days after the notice of appeal is submitted. When an appeal hearing is requested, the commissioner, or the commissioner's designee, shall schedule an appeal hearing no sooner than 15 days but within 45 days after the receipt of the notice of appeal and give notice thereof to the parties in interest. Any party requesting an appeal hearing shall have the right to appear before the commissioner, or the commissioner's designee, present evidence and witnesses and may be represented by legal counsel. The commissioner, or the commissioner's designee, may also present evidence and witnesses and may be represented by legal counsel.
+
+(1) The hearing may be transcribed at the request of appellant and the appellant shall procure a certified court reporter, pay all costs for takedown and provide a sealed copy of the transcript to the director for inclusion in record. An additional unsealed copy of the transcript shall also be provided to the commissioner, or the commissioner's designee.
+
+(2) The failure of notice caused by missing or incomplete address shall excuse the commissioner, or the commissioner's designee, from meeting any deadline set forth herein.
+
+(d) *The Preparation and Composition of the Record.* The notice of appeal may refer to any documents submitted as a part of the building permit application that show that the determination of the amount of the development impact fee, credit or refund should be different from that made in the written determination. At the appellant's discretion, the notice of appeal may contain other documents which the appellant believes to be relevant but which are not already a part of the application for building permit.
+
+(1) The record to be considered by the commissioner, or the commissioner's designee, shall consist of all documents submitted as a part of the notice of appeal and any documents which are a part of the building permit application. The City Code is presumed to be a part of the record.
+
+(2) The appellant shall at all times be responsible for any costs for the preparation of the additional documents deemed relevant and the submission of such documents to the director within 15 days after the filing of the notice of appeal.
+
+(e) Matters to be Decided on Appeal. An appeal goes to the administrative decisions concerning the determination of the amount of the fee, credit or refund but does not determine as a matter of law whether a fee, credit or refund is due; provided however, that where claims of a constitutional nature to the effect that the fee cannot be imposed, or that a credit or refund has been improperly denied are raised, such claims must also be presented to the commissioner, or the commissioner's designee, so that the city council will be on notice thereof. The commissioner, or the commissioner's designee, shall make findings of fact and uphold or amend the administrative decision based on the criteria set forth in this ordinance and shall give written notice of his decision to the appellant. Under no circumstances is the commissioner, or the commissioner's designee, authorized to negotiate or waive the impact fees imposed under this chapter as a part of his decision.
+
+(f) Time for Decision. The commissioner, or the commissioner's designee, shall decide the appeal of such administrative matters within a reasonable time following the submission of the record or the hearing, if one is requested. If the commissioner, or the commissioner's designee, has not decided within 60 days after the date of the hearing, if one is requested, or the date following the final date for submission of documents to be included the record, an appellant may request in writing that a decision be made within 30 days and the commissioner, or the commissioner's designee, shall issue such decision within 30 days, unless a time certain for the decision is agreed to by both parties and set forth in writing.
+
+(g) Superior Court Review of Commissioner's Decision. Any person aggrieved by a decision of the commissioner, or the commissioner's designee, on the administrative matters decided by him may take an appeal to the Superior Court of Fulton County within 30 days after the date that the written decision is sent to the appellant, where such decision shall be reviewed on the evidence in the record before the commissioner, or the commissioner's designee, in the same manner as other administrative appeals. The commissioner, or the commissioner's designee,
+
+shall, after being served with notice of the appeal, cause the record to be prepared and sent for review.
+
+(h) Payment Under Protest. A developer may pay a development impact fee under protest to obtain a building permit, and by making such payment shall not be estopped from exercising the right of appeal or receiving a refund of any amount deemed to have been improperly collected.
+
+(i) Effect of Filing Appeal. The filing of an appeal shall not stay the collection of a development impact fee.
+
+(Code 1977, § 19-1018; Ord. No. 2021-13(21-O-0096), § 2(Exh. B), 3-8-21)
+
+State law reference—Appeals, O.C.G.A. § 36-71-10.
