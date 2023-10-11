@@ -1,0 +1,8 @@
+# Sec. 150-153. Permit form and display.
+
+(a) The residential parking permit shall be a decal and shall be affixed only to the motor vehicle for which it was issued. The decal shall be permanently attached to the inside lower corner of the rear window, driver's side and must be clearly visible from outside the vehicle. Information shown on the permit decal shall include but not be limited to the residential permit parking area identification letter, the permit number and the expiration date.
+
+(b) The visitor parking permit shall be a temporary permit designed for use by transient visitors and guests of residents of a residential permit parking area. Except as provided in subsection (c) of this section, each visitor permit shall be valid for 15 days and shall provide all the rights and privileges of a residential parking permit. The visitor parking permit shall be of a form and shall be displayed as determined by the department of transportation.
+
+(c) The department of transportation may issue a temporary parking permit, valid for not more than one year, for a vehicle operated by a person who provides health care services on a regular basis at an address within a residential permit parking area. Such temporary permit shall be a visitor parking permit bearing special validation and which is issued by the department of transportation upon satisfactory proof of need presented by the resident at such address.
+A temporary parking permit shall not be issued for use by a person who provides services for a commercial activity conducted at a residence. (Ord. No. 2002-56, § 1, 7-9-02; Ord. No. 2010-37(10-O-0468), § 8, 7-15-10; Ord. No. 2023-45(23-O-1399), § 1, 10-11-23)
