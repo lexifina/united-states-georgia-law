@@ -1,0 +1,5 @@
+# Sec. 2-373. Office of the treasury, debt, and investments.
+
+The functions and duties of the office of the treasury, debt, and investments shall be to oversee major functions of the city’s financial position with primary responsibilities for the management of the city’s debt, cash and investment functions to include debt management, long term financial plans, debt issuances, analysis and management of existing debt, cash flow, forecasting, liaising with financial advisors, bond rating agencies and investors, and maintaining banking relationships. The responsibilities of this office also include performing evaluations on the city’s financial position and the development of recommendations to improve the city’s finances.
+
+(Code 1977, § 7-1002(e); Ord. No. 2003-70, § 7, 5-27-03; Ord. No. 2005-19, § 1, 3-25-05; Ord. No. 2007-28(07-O-0712), § 3, 5-29-07; Ord. No. 2011-11(11-O-0350), § 3, 4-27-11; Ord. No. 2018-24(18-O-1330), § 2, 6-27-18); Ord. No. 2020-35(20-O-1397), § 3, 6-24-20; Ord. No. 2024-30(24-O-1386), § 2, 8-19-24)
