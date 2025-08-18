@@ -1,0 +1,11 @@
+# Sec. 138-232. Definitions.
+
+As used in this article, unless specifically stated otherwise, the following terms shall mean and include:
+
+*City* means the City of Atlanta, Georgia, a municipal corporation of the State of Georgia.
+
+*Off-street right-of-way dining area* means a space in which an eating and drinking establishment serves food and beverages as part of the operation of the eating and drinking establishment on the sidewalk in the city’s right of way. An off-street right-of-way dining area must be located on the sidewalk in the city’s right of way directly in front of an eating and drinking establishment and may only be separated from the establishment by portions of the right of way reserved for pedestrian clearance. The width of the right-of-way dining area may not exceed the width of the portion of the establishment facing the right of way and may contain no more than 50 percent of the total seating capacity of the establishment. If an eating and drinking establishment obtains permits for both off-street and on-street right-of-way dining, the on-street and off-street dining combined shall not exceed more than 50 percent of the total seating capacity of the establishment.
+
+*On-street right-of-way dining area* means a space in which an eating and drinking establishment serves food and beverages as part of the operation of the eating and drinking establishment on the street in the city’s right of way, where there is an existing non metered parking area or sufficient space within an existing travel lane to accommodate it. An on-street right-of-way dining area must be located on the street in the city’s right of way directly in front or adjacent to an eating and drinking establishment. The width of the on-street right-of-way dining area may not exceed the width of the portion of the establishment facing or adjacent to the right of way and may contain no more than 50 percent of the total seating capacity of the establishment. If an eating and drinking establishment obtains permits for both off-street and on-street right-of-way dining, the on-street and off-street dining combined shall not exceed more than 50 percent of the total seating capacity of the establishment.
+
+(Ord. No. 2019-60(19-O-1354), § 1, 11-13-19; Ord. No. 2025-30(25-O-1426), § 1, 8-18-25)
