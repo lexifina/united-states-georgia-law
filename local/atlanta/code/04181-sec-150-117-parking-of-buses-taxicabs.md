@@ -1,0 +1,3 @@
+# Sec. 150-117. Parking of buses, taxicabs.
+
+The driver of a bus or taxicab shall not park upon any street in any business district at any place other than at a bus stop or taxicab stand, respectively, except that this section shall not prevent the driver of the vehicle from temporarily stopping in accordance with other stopping or parking regulations at any place for the purpose of and while actually engaged in loading or unloading passengers and except for making emergency repairs. This section shall not apply to common carriers stopping at regular designated passenger or layover locations. (Code 1977, § 13-2246)
