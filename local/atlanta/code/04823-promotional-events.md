@@ -1,0 +1,3 @@
+# Promotional Events:
+
+The Director of the Office of Cultural Affairs or her/his designee shall be permitted to hold up to six Cyclorama promotional event days per calendar year during which s/he may reduce all or some of the Cyclorama admission fees set forth above by no more than $2.00. The Director or her/his designee shall have the discretion of applying the promotional event reduced fee structure to City of Atlanta residents only, on any or all of the promotional event days. The promotional event days and the discounts associated therewith shall be advertised in advance on the Cyclorama website.
