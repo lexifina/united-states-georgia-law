@@ -1,0 +1,5 @@
+# Sec. 10-88. Distances of establishments from residences, schools, churches, libraries, hospitals and other public places.
+
+(a) No license hereunder shall be issued for any location where alcoholic beverages are sold whose proposed boundary line is within 300 feet of any private residence. The distance for the purpose of this section, notwithstanding the definition of distance contained in section 10-1, shall be measured by straight line from the closest point of the property line of the proposed site where alcoholic beverages are sold to the nearest point of any residential building, provided, however, that when the applicant is located within a shopping center containing a minimum of 80,000 square feet the distance from any private residence shall be reduced to 150 feet.
+
+(b) No license shall be issued hereunder where the applicant's place of business where alcoholic beverages are to be sold is located within 300 feet of a branch of the Atlanta Public Library or within 500 feet of any church, or public park or within 300 feet of any private hospital, or mental health care facility, or public hospital which is owned and operated by any government agency
