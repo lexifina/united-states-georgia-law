@@ -1,0 +1,3 @@
+# Sec. 41. Application To Existing Notices and Cases.
+
+It is the specific intent of this Ordinance not to invalidate any active court cases or notices prepared in accordance with the 1980 Housing Code, as amended. For all cases now pending in court, the 1980 Housing Code as amended shall remain in full force and effect until a final determination is made in those cases. All other notices now in existence under the 1980 Atlanta Housing Code shall be subject to the revised Code and shall be valid and enforceable Notices pursuant to this revised Code. This revised Code shall be known as and may be cited as the 1987 Atlanta Housing Code.
