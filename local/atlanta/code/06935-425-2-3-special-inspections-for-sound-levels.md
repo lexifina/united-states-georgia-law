@@ -1,0 +1,3 @@
+# 425.2.3. Special Inspections for Sound Levels.
+
+An approved agency, funded by the building owner, shall furnish report(s) of test findings indicating that the sound level results follow this section, applicable laws and ordinances, and the construction documents. Discrepancies shall be brought to the attention of the design professional and Chief Building Official prior to the completion of said work. A final testing report documenting required testing and corrections of any discrepancies noted in prior tests shall be submitted by the design professional to the Chief Building Official or designed staff for purposes of demonstrating compliance.
