@@ -1,0 +1,3 @@
+# Sec. 9-95. Applicability.
+
+The exemption granted by this Act shall not apply to or affect any state taxes, City of Atlanta School District taxes for educational purposes, county taxes for county purposes, or county school district taxes for educational purposes. The homestead exemption granted by this Act shall be in lieu of and not in addition to any other homestead exemption applicable to City of Atlanta ad valorem taxes for city purposes. A person entitled to an exemption under local law or local constitutional amendment in an amount greater than this exemption shall be entitled to such exemption in lieu of the exemption granted by this Act. (1992 Ga. Laws, page 7007, § 5)
