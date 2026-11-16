@@ -1,0 +1,5 @@
+# Sec. 122-26. Applicability of article.
+
+Every person, except licensed junk dealers and pawnbrokers, who, exclusively or as incidental to or in connection with other business, purchases, sells or acquires in trade used or secondhand jewelry of any kind or description, including watches and clocks or articles of that kind or description made in whole or in part of gold, silver, platinum or other precious metals; diamonds, emeralds, rubies or other precious stones; pistols or guns; bicycles or accessories, shall, for the purpose of this article, be a secondhand dealer. Any person who shall purchase any article of the kinds described in this section from any person other than a bona fide dealer in those articles shall, for the purpose of making the reports required in this article, also be a secondhand dealer and subject to all the sections of this article relating to those records and reports. However, secondhand dealers are specifically prohibited from buying or selling any automobile parts and accessories, including tires and batteries, under this article.
+
+(Code 1977, § 14-6391)
