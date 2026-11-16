@@ -1,0 +1,3 @@
+# 425.2.6. COMMISSIONING.
+
+Where application is made for construction permit as described in this section, the registered design professional of record shall perform commissioning during construction and after occupancy as required by Table 425.2.6 The registered design professional of record and engineers of record involved in the design of the project permitted is able to act as the commissioning approving agency provided those personnel meet the qualification requirements of this section in compliance with Section 425. The registered design professional shall provide written documentation to the Chief Building Official or designee demonstrating competence and relevant experience or training.
