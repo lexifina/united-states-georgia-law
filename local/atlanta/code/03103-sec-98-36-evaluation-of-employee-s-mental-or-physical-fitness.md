@@ -1,0 +1,3 @@
+# Sec. 98-36. Evaluation of employee’s mental or physical fitness.
+
+The police chief is authorized to order an employee of the department of police to submit to an evaluation of the employee’s mental or physical fitness for duty, when there is an articulable basis to suspect that an employee may be physically or mentally impaired. If such an evaluation reveals possible impairment, the police chief may make whatever administrative reassignment deemed necessary by the police chief and seek approval from the commissioner of personnel and human resources to invoke the disability process set forth in chapter 114, article IV, division 12 of this Code.
