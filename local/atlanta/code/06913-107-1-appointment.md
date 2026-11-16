@@ -1,0 +1,3 @@
+# 107.1. APPOINTMENT.
+
+There is hereby created a Board to be known as the Building Code Advisory Board, consisting of nine (9) members to be appointed by the Mayor. Each member shall be either an architect, engineer, or contractor with not less than ten (10) years experience in the field. The Board will elect one of its members as Chairman. Five members of said Board shall constitute a quorum thereof for the transaction of any and all business properly coming before them. All terms shall be for a period of two years, except that any term shall be automatically extended until such time as the Mayor appoints a successor.
