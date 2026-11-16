@@ -1,0 +1,5 @@
+# Sec. 4-41. Same—Vacancies; method of appointment; removal; retirement.
+
+(a) In the event of a vacancy in office of a judge of the court for any cause, the mayor shall fill such vacancy by appointing one of three qualified persons nominated by a judicial nominating commission constituted for the purpose of nominating city court judges in the territorial jurisdiction. All members of such commission shall reside within the city where such court is located. If such a commission does not exist within the territorial jurisdiction, the mayor shall appoint one of three qualified persons nominated by the judges of the superior court having territorial jurisdiction in the county where such court is located. Each judge so appointed shall hold office for a term ending with the regular city election following the date of appointment.
+
+(b) Judges of a city court shall be subject to discipline, removal, and involuntary retirement pursuant to Article VI, Section VII, Paragraphs VI and VII of the Constitution of the State of Georgia. (1996 Ga. Laws, page 627, § 5)
