@@ -1,0 +1,5 @@
+# 105.2. Notice of Unsafe System or Equipment.
+
+(a) Upon receipt of information that systems or pieces of equipment covered by this code are unsafe, the director, bureau of buildings shall make or cause to be made an inspection; and if it is found that an unsafe condition exists, he shall serve or cause to be personally served on the owner, or one of the owners, executors, administrators, agents, lessees, or other persons who may have a vested or contingent interest in the same, a written notice containing the description of the particulars in which the systems or equipment are unsafe, and an order requiring the same to be made safe, as may be deemed necessary by the director, bureau of buildings.
+
+(b) If the person to whom such notice and order is addressed cannot be found, after diligent search, then such notice and order shall be sent by registered mail to the last-known address of such person; and a copy of such notice shall be posted in a conspicuous place on the premises to which it relates. Such mailing and posting shall be deemed adequate notice.
