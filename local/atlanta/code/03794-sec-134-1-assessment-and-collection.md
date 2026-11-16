@@ -1,0 +1,3 @@
+# Sec. 134-1. Assessment and collection.
+
+All matters related to the assessment and collection of all special assessments and liens related thereto as provided by law and assessed against any property within the city shall be done on behalf of the city by the revenue collection administrator duly designated by the chief financial officer, all in conformity with and as provided by the laws of this state relating to the assessment and collection of taxes due the city and the enforcement of liens relating thereto; provided, however, all sales related to such special assessments, collections and liens shall be conducted on the steps of the city hall at the time and in the manner otherwise specified by law. (Code 1977, § 7-4053)
