@@ -1,0 +1,3 @@
+# Sec. 16-19C.005. Residential intensity ratings and related requirements.
+
+Residential intensities shall be permitted according to the appropriate sector number maximum intensities and related ratios as shown on Table I, Land Use Intensity Ratios (see section 16-10.007) as approved by the council through an application filed for a Planned Development Office-Commercial (PD-OC) District. (Code 1977, § 16-19C.005)
