@@ -1,0 +1,3 @@
+# 425.2.4. Testing for mechanical and electrical generator equipment outside of buildings.
+
+Special inspections shall be conducted in accordance with Section 425.2.5 to demonstrate compliance with the requirements of Section 425. Testing shall be conducted following the complete installation of the equipment or generators, the installation of sound reduction barriers, and balancing and operation of the equipment or generators. Testing shall be at locations representing each side of the project building. Such testing shall demonstrate that the equipment is capable of compliance with the limits.
