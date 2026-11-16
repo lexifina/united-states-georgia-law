@@ -1,0 +1,3 @@
+# Sec. 98-73. Concealing identity of member taking examination.
+
+The identity of every sworn member taking a written test under this division shall be concealed by the use of a numbered identification system. The identity of any candidate shall not be revealed until all written test papers have been scored and the minimum passing score set in accordance with this division. Any sworn member whose written test paper bears the member’s name or any other identifying mark or any sworn member who reveals an identification number to the police chief or to any employee of the department of police shall be disqualified from further competition and shall be so notified.
