@@ -1,0 +1,3 @@
+# (1) Authority.
+
+The City of Atlanta pursuant to the Article IX, § II, Paras. II and III, and Art. IX, §IV, Para. II of the Constitution of the State of Georgia, O.C.G.A. § 36-34-5, and the Atlanta City Charter § 1-102(C)(9) has the authority to provide and the responsibility of providing drinking water and wastewater service to its water and sewer customers both inside and outside the corporate, boundaries of the City of Atlanta and to fix rates, charges and fees for same. The provision of clean drinking water and continuous wastewater service promotes the safety, health and general welfare of the City of Atlanta and its inhabitants pursuant to the Atlanta City Charter § 1-102(b).
