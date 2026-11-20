@@ -1,0 +1,5 @@
+## Chapter 224-2 NOTIFICATION OF TIMBER HARVESTING ACTIVITY
+
+### Rule 224-2-.01 Notification of Timber Harvesting Activity Rule
+
+The Director of the Georgia Forestry Commission, as authorized by O.C.G.A. Section 12-6-24(c) hereby establishes the standard form, (hereinafter Form 12-6-24) attached hereunto, to be used by any Georgia counties requiring such timber harvesting notification and affected businesses in the notification of timber harvesting activity. Form 12-6-24 complies with all information requirements of O.C.G.A. Section 12-6-24 . Form 12-6-24 shall be provided to the county of harvest by the timber harvester prior to if possible, but in no event later than 24 hours prior to any harvest action. Each separate tract of timber harvest will require a separate Form 12-6-24. Form 12-6-24 may be submitted in person, by transmission of an electronic record via telefacsimile, e-mail, or such other means as approved by the governing authority, or by mail. Notice shall be made only in such form as prescribed by rule or regulation of the director, and shall be limited to the information set forth in O.C.G.A. Section 12-6-24 .
