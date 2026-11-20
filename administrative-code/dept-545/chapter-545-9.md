@@ -1,0 +1,9 @@
+## Chapter 545-9 CONTINUING PROFESSIONAL DEVELOPMENT UNITS FOR LICENSURE OF THERAPEUTIC RECREATION PROFESSIONALS
+
+### Rule 545-9-.01 Repealed
+
+### Rule 545-9-.02 Repealed
+
+### Rule 545-9-.03 Repealed
+
+### Rule 545-9-.04 Repealed
