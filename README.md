@@ -68,7 +68,7 @@ Georgia's Constitution and the whole Official Code of Georgia Annotated (statute
 | `title-52/` | O.C.G.A. Title 52. Waters of The State, Ports, and Watercraft, 207 sections | 1 | Same |
 | `title-53/` | O.C.G.A. Title 53. Wills, Trusts, and Administration of Estates, 490 sections | 1 | Same |
 
-That is all the law this repository holds today: the Constitution and all 53 titles of the Code. Session laws, local and special laws and regulations are not in it.
+That is all the law this repository holds today: the Constitution and all 53 titles of the Code. Since 2026-11-30 it also holds session laws (`session-laws/`), administrative rules (`administrative-code/`), court rules (`court-rules/`) and a city code (`local/`); local and special laws are not collected separately.
 
 ## Where the text comes from
 
