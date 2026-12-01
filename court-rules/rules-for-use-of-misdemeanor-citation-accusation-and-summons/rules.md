@@ -1,44 +1,58 @@
 # Rules for use of Misdemeanor Citation, Accusation and Summons
 
 Rules for Use of Uniform Misdemeanor Citation, Accusation & Summons 
-(O.C.G.A. § 15-5-21.1) 
-Version 2.15.2019 
+Version 12.7.18 
+ 
+ 
 Uniform Misdemeanor Citation and Complaint Form - Form and Style 
-(1) The Uniform Citation, Accusation, and Summons shall be used by all law enforcement 
+ 
+(1) The Uniform Citation, Summons, and Accusation shall be used by all law enforcement 
 officers who are empowered to enforce the criminal laws and ordinances in effect in this 
 State. Such citation shall be by the following form in a four-part series, at least 8 ½ 
 inches in width and 11 inches in length except that computer generated or electronically 
 submitted citations shall not have a series requirement and may appear up to 8 ½ inches 
-in width and 11 inches in length.
+in width and 11 inches in length. 
+ 
 a. Court Copy, front and back: 
-Click here to view image
+Click here to view image 
+ 
 b. Defendant's copy, front and back: 
-Click here to view image
+Click here to view image 
+ 
 c. Issuing department copy, front and back: 
-Click here to view image
+Click here to view image 
+ 
 d. Officer's copy, front and back: 
-Click here to view image
+Click here to view image 
+ 
 (2) The bar code and highlighted offender signature bar on the front of each part of the 
-Uniform Citation form are optional.
+Uniform Citation form are optional. 
+ 
 (3) The Judicial Council may review and recommend additional or alternative versions of 
-this form.
+this form. 
+ 
 Uniform Misdemeanor Citation and Complaint Form - Record Accountability 
+ 
 (1) Each uniform citation, electronic or otherwise, shall have a unique number and shall 
-include a designation of the agency issuing the citation.
+include a designation of the agency issuing the citation. 
+ 
 (2) Any law enforcement agency which utilizes the uniform citation shall establish a system 
 of accountability for each citation, electronic or otherwise, which comes into its 
 possession. This system shall include a file or files containing, in numerical order, or 
 alphabetical order, the agency copy of each issued citation and such additional records 
-and files as may be necessary to account, by unique number, for:
+and files as may be necessary to account, by unique number, for: 
+ 
 a. The date of distribution of each blank uniform citation (or block of citations) and 
-the officer to whom given.
-b. All copies of all voided citations.
+the officer to whom given. 
+ 
+b. All copies of all voided citations. 
+ 
 c. The circumstances under which any uniform citation (or block of citations) has 
-been lost or misplaced.
+been lost or misplaced. 
 
-Version 2.15.2019 
-Rules for Use of Uniform Misdemeanor Citation, Accusation & Summons 
-(O.C.G.A. § 15-5-21.1) 
+Version 12.7.18 
+Rules for use of Uniform Misdemeanor Citation, Accusation & Summons 
+ 
  
  
 (3) Agency records concerning the uniform citation are public records. They shall be made 
@@ -86,9 +100,8 @@ release, if any.
 b. If the bail schedule permits release upon a signature bond from the defendant, no 
 further action needs be taken with respect to bail. 
 
-Version 2.15.2019 
-Rules for Use of Uniform Misdemeanor Citation, Accusation & Summons 
-(O.C.G.A. § 15-5-21.1) 
+Version 12.7.18 
+Rules for use of Uniform Misdemeanor Citation, Accusation & Summons 
  
  
  
@@ -124,9 +137,4 @@ without delay.
  
 Uniform Misdemeanor Citation and Complaint Form - Written Guilty Pleas 
  
-[RESERVED] 
- 
-Effective Date 
- 
-These Rules and the Uniform Citation, Accusation & Summons form provided herein shall 
-become effective on July 1, 2019.
+[RESERVED]
